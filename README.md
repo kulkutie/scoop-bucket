@@ -24,13 +24,13 @@ Each manifest in `bucket/` pins one release tag and the SHA256 of its Windows zi
 When a new release is published, update `bucket/bsdtar.json`:
 
 1. `version` — the release tag (four-part `x.x.x.x`, e.g. `3.9.0.0`).
-2. `architecture.64bit.url` — the matching asset URL. From the next release on, the
-   Windows zip basename is `bsdtar-tar_<version>_win64.zip` (underscores, four-part
-   version), e.g. `bsdtar-tar_3.9.0.0_win64.zip`.
+2. `architecture.64bit.url` — the matching asset URL. The Windows zip basename is
+   `bsdtar-<version>-win64.zip` (hyphens, four-part version), e.g.
+   `bsdtar-3.9.0.0-win64.zip`.
 3. `architecture.64bit.hash` — the zip SHA256 from that release's `SHA256SUMS.txt`.
-4. `architecture.64bit.extract_dir` — the zip's actual top-level folder name.
+4. `architecture.64bit.extract_dir` — the zip's top-level folder name, which matches
+   the zip basename stem, e.g. `bsdtar-3.9.0.0-win64`.
 
-> Note: the `3.8.11.0` zip was republished under the new basename
-> `bsdtar-tar_3.8.11.0_win64.zip`; its internal top-level folder is still
-> `bsdtar-3.8.11-win64/`, so `extract_dir` keeps that value. From `3.9.0.0` onward
-> the internal folder follows the same `bsdtar-tar_<version>_win64` basename.
+> Note: `3.8.11.0` was repackaged so the zip basename and its internal top-level
+> folder are both `bsdtar-3.8.11.0-win64`. The earlier `bsdtar-tar_<version>_win64`
+> naming was abandoned.

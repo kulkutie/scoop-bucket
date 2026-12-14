@@ -5,9 +5,9 @@
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kulkutie/bsdtar-win64-precompiled/releases/download/3.8.11.0/bsdtar-tar_3.8.11.0_win64.zip",
-            "hash": "sha256:a9f86acc05ff5fe2ddfe71611c126b0fe7d4b3d45bdef0faff33630f53f5b5cf",
-            "extract_dir": "bsdtar-3.8.11-win64",
+            "url": "https://github.com/kulkutie/bsdtar-win64-precompiled/releases/download/3.8.11.0/bsdtar-3.8.11.0-win64.zip",
+            "hash": "sha256:f7ffff7f85d1acc774a9a0f2a14ce0ee50d0f433c94f7b4c8ea7b9851fb08102",
+            "extract_dir": "bsdtar-3.8.11.0-win64",
             "bin": [
                 "bsdtar.exe",
                 "bsdcat.exe",
