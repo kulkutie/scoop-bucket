@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/kulkutie/bsdtar-win64-precompiled/releases/download/3.8.11.0/bsdtar-3.8.11-win64.zip",
-            "hash": "a9f86acc05ff5fe2ddfe71611c126b0fe7d4b3d45bdef0faff33630f53f5b5cf",
+            "hash": "sha256:a9f86acc05ff5fe2ddfe71611c126b0fe7d4b3d45bdef0faff33630f53f5b5cf",
             "extract_dir": "bsdtar-3.8.11-win64",
             "bin": [
                 "bsdtar.exe",
