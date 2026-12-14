@@ -1,0 +1,20 @@
+{
+    "version": "3.8.11.0",
+    "description": "Self-compiled dynamic build of bsdtar/libarchive 3.8.11 for Windows x64 (MinGW-w64 GCC 14, win32 threads).",
+    "homepage": "https://github.com/kulkutie/bsdtar-win64-precompiled",
+    "license": "BSD-2-Clause",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/kulkutie/bsdtar-win64-precompiled/releases/download/3.8.11.0/bsdtar-3.8.11-win64.zip",
+            "hash": "a9f86acc05ff5fe2ddfe71611c126b0fe7d4b3d45bdef0faff33630f53f5b5cf",
+            "extract_dir": "bsdtar-3.8.11-win64",
+            "bin": [
+                "bsdtar.exe",
+                "bsdcat.exe",
+                "bsdcpio.exe",
+                "bsdunzip.exe",
+                "iconv.exe"
+            ]
+        }
+    }
+}
