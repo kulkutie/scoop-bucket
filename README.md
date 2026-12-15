@@ -15,19 +15,19 @@ After install, open a new terminal and run `bsdtar --version`.
 ### Installed layout
 
 Scoop unpacks the zip and promotes its top-level folder's contents into
-`~/scoop/apps/bsdtar/current/` (the `extract_dir` entry removes the version shell),
+`~\scoop\apps\bsdtar\current\` (the `extract_dir` entry removes the version shell),
 so the layout matches the manual install exactly — no `bsdtar-<version>-win64\`
 subfolder:
 
 ```text
-~/scoop/apps/bsdtar/current/        <- root (equivalent to C:\Tool\tar3\)
+~\scoop\apps\bsdtar\current\        <- root (equivalent to C:\Tool\tar3\)
 ├── bsdtar.exe  (and bsdcat/bsdcpio/bsdunzip/iconv .exe)
 ├── *.dll (17 files)
 ├── README.md
 └── licenses\                       <- 17 license texts, one level below
 ```
 
-Scoop shims the five `.exe` files (`bin`) into `~/scoop/shims`, which is on PATH,
+Scoop shims the five `.exe` files (`bin`) into `~\scoop\shims`, which is on PATH,
 so no manual PATH edit is needed.
 
 ### Update
