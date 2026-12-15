@@ -1,9 +1,9 @@
-# kulkutie Scoop bucket
+### kulkutie Scoop bucket
 
 Scoop bucket for the Windows x64 precompiled `bsdtar` (tar CLI archiver) builds from
 [kulkutie/bsdtar-win64-precompiled](https://github.com/kulkutie/bsdtar-win64-precompiled).
 
-## Install
+### Install
 
 ```powershell
 scoop bucket add kulkutie https://github.com/kulkutie/scoop-bucket
@@ -12,7 +12,7 @@ scoop install bsdtar
 
 After install, open a new terminal and run `bsdtar --version`.
 
-## Installed layout
+### Installed layout
 
 Scoop unpacks the zip and promotes its top-level folder's contents into
 `~/scoop/apps/bsdtar/current/` (the `extract_dir` entry removes the version shell),
@@ -30,13 +30,13 @@ subfolder:
 Scoop shims the five `.exe` files (`bin`) into `~/scoop/shims`, which is on PATH,
 so no manual PATH edit is needed.
 
-## Update
+### Update
 
 ```powershell
 scoop update bsdtar
 ```
 
-## Manifest maintenance
+### Manifest maintenance
 
 Each manifest in `bucket/` pins one release tag and the SHA256 of its Windows zip.
 The `url` and `extract_dir` fields use Scoop's `$version` variable, so when a new
