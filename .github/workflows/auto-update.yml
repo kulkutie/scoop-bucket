@@ -1,0 +1,39 @@
+name: Auto-update bsdtar manifest
+
+# Checks the latest stable release of kulkutie/bsdtar-win64-precompiled and
+# updates bucket/bsdtar.json (version + SHA256) when a new one appears.
+"on":
+  schedule:
+    # UTC 17 minutes past every 6 hours (off-peak minute; GitHub cron may lag)
+    - cron: "17 */6 * * *"
+  workflow_dispatch: {} # manual run from the Actions tab
+
+permissions:
+  contents: write # allow the bot to commit the updated manifest
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout bucket
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update manifest from latest release
+        run: python3 scripts/update_manifest.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bucket/bsdtar.json
+          if git diff --cached --quiet; then
+            echo "No manifest change; nothing to commit."
+          else
+            git commit -m "chore: auto-update bsdtar manifest to latest release"
+            git push
+          fi
