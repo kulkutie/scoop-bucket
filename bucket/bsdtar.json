@@ -1,6 +1,6 @@
 {
     "version": "3.8.11.0",
-    "description": "Precompiled bsdtar tar CLI archiver 3.8.11 (libarchive core) for Windows x64, MinGW-w64 GCC 14, win32 threads.",
+    "description": "Precompiled bsdtar tar CLI archiver (libarchive core) for Windows x64, MinGW-w64 GCC 14, win32 threads.",
     "homepage": "https://github.com/kulkutie/bsdtar-win64-precompiled",
     "license": "BSD-2-Clause",
     "architecture": {
@@ -15,6 +15,15 @@
                 "bsdunzip.exe",
                 "iconv.exe"
             ]
+        }
+    },
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/kulkutie/bsdtar-win64-precompiled/releases/download/$version/bsdtar-$version-win64.zip",
+                "extract_dir": "bsdtar-$version-win64"
+            }
         }
     }
 }
