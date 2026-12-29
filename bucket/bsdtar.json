@@ -1,12 +1,12 @@
 {
-    "version": "3.8.11.0",
+    "version": "3.8.12.0",
     "description": "Precompiled bsdtar tar CLI archiver (libarchive core) for Windows x64, MinGW-w64 GCC 14, win32 threads.",
     "homepage": "https://github.com/kulkutie/bsdtar-win64-precompiled",
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
             "url": "https://github.com/kulkutie/bsdtar-win64-precompiled/releases/download/$version/bsdtar-$version-win64.zip",
-            "hash": "sha256:f7ffff7f85d1acc774a9a0f2a14ce0ee50d0f433c94f7b4c8ea7b9851fb08102",
+            "hash": "sha256:36afa9c07b92b290ef4b8b7374add7825a57f06073742369ea7a506c55683924",
             "extract_dir": "bsdtar-$version-win64",
             "bin": [
                 "bsdtar.exe",
